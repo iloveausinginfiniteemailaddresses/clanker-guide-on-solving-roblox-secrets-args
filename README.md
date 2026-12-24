@@ -125,4 +125,4 @@ Strings of random alphanumeric characters without spaces are almost always platf
   * *Media & Crypto:* Audacity, Sonic Visualiser, VLC, FFmpeg, Photopea/GIMP, Aperi'Solve, CyberChef, dCode.fr, Wayback Machine.
   * *Organization:* Obsidian, Notion, or Miro (for visual conspiracy-board mapping).
 * **Document Everything:** Log every discovery with screenshots, exact subplace IDs, timestamps, and raw transcriptions so multi-step puzzles never hit a dead end.
-* **Stay Within Roblox ToS:** Never use third-party Luau script executors, DLL injectors, or credential brute-forcers. Every legitimate Roblox ARG is solvable using standard gameplay, safe client configurations, non-invasive cache tools, public APIs, and external forensic tools.
+* **Stay Within Roblox ToS:** Never use third-party Luau script executors, DLL injectors, or credential brute-forcers. Every legitimate Roblox ARG is solvable using standard gameplay, safe client configurations, non-invasive cache tools, public APIs, and external forensic tools. (this is complete bs, use whatever you want as long as it doesn't involve you looking up the answer!)
